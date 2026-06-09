@@ -9,7 +9,7 @@ const Stack = createNativeStackNavigator();
 export default function StackNavigator() {
   return (
     <Stack.Navigator screenOptions={{ headerShown: false }}>
-      
+
       <Stack.Screen
         name="Login"
         component={LoginScreen}
@@ -23,6 +23,7 @@ export default function StackNavigator() {
       <Stack.Screen
         name="ProductDetail"
         component={ProductDetailScreen}
+        options={{ animation: 'slide_from_right' }}
       />
 
     </Stack.Navigator>
